@@ -4,7 +4,7 @@ name: Generate cover Games Website
 on:
   push:
     paths:
-      - 'sega-saturn-games.json'
+      - 'snes-games.json'
       - 'requirements.txt'
       - '*.py'
       - '.github/workflows/generate-covers.yml'
