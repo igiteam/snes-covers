@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-snes_games_snes9x Games Grid Generator
-Creates an Xemu-style grid website from your snes_games_snes9x games JSON
+snes Games Grid Generator
+Creates an Xemu-style grid website from your snes games JSON
 Shows title as text overlay when image fails to load
 """
 
@@ -10,9 +10,9 @@ import os
 from datetime import datetime
 
 # Configuration
-JSON_FILE = "snes_games_snes9x.json"
-OUTPUT_HTML = "snes_games_snes9x.html"
-PLACEHOLDER_IMAGE = "https://raw.githubusercontent.com/igiteam/snes-covers/refs/heads/master/segagenesis-cover-default.png"
+JSON_FILE = "snes-games.json"
+OUTPUT_HTML = "index"
+PLACEHOLDER_IMAGE = "https://raw.githubusercontent.com/igiteam/snes-covers/refs/heads/master/snes-cover-default.png"
 RAW_BASE_URL = "https://raw.githubusercontent.com/igiteam/snes-covers/tree/master/covers"
 
 def load_games_data():
@@ -54,19 +54,19 @@ def generate_html(games):
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sega Genesis Games Collection</title>
+  <title>SNES Games Collection</title>
 
-  <link rel="icon" href="https://cdn.sdappnet.cloud/rtx/images/sega-genesis-icon.png" type="image/png">
-  <link rel="apple-touch-icon" href="https://cdn.sdappnet.cloud/rtx/images/sega-genesis-icon.png" sizes="180x180">
-  <link rel="icon" type="image/png" href="https://cdn.sdappnet.cloud/rtx/images/sega-genesis-icon.png" sizes="192x192">
-  <link rel="icon" type="image/png" href="https://cdn.sdappnet.cloud/rtx/images/sega-genesis-icon.png" sizes="512x512">
-  <meta itemprop="name" content="Sega Genesis Games Collection">
-  <meta property="og:title" content="Sega Genesis Games Collection">
+  <link rel="icon" href="https://raw.githubusercontent.com/igiteam/snes-covers/refs/heads/main/sega-genesis-icon.png" type="image/png">
+  <link rel="apple-touch-icon" href="https://raw.githubusercontent.com/igiteam/snes-covers/refs/heads/main/sega-genesis-icon.png" sizes="180x180">
+  <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/igiteam/snes-covers/refs/heads/main/sega-genesis-icon.png" sizes="192x192">
+  <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/igiteam/snes-covers/refs/heads/main/sega-genesis-icon.png" sizes="512x512">
+  <meta itemprop="name" content="SNES Games Collection">
+  <meta property="og:title" content="SNES Games Collection">
   <meta property="og:url" content="">
   <meta property="og:type" content="website">
-  <meta name="twitter:title" content="Sega Genesis Games Collection">
+  <meta name="twitter:title" content="SNES Games Collection">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="apple-touch-icon" href="https://cdn.sdappnet.cloud/rtx/images/sega-genesis-icon.png" sizes="180x180">
+  <link rel="apple-touch-icon" href="https://raw.githubusercontent.com/igiteam/snes-covers/refs/heads/main/sega-genesis-icon.png" sizes="180x180">
 
   <style>
     body {{
@@ -237,14 +237,14 @@ def generate_html(games):
   <div id="saved-search-container">
     <div class="search-row">
       <a href="https://www.retrodev.com/blastem/" target="_blank">
-        <img src="https://cdn.sdappnet.cloud/rtx/images/sega-genesis-icon.png" class="icon" alt="Sega Genesis logo">
+        <img src="https://raw.githubusercontent.com/igiteam/snes-covers/refs/heads/main/snesicon.png" class="icon" alt="SNES logo">
       </a>
       <input type="text" id="saved-search-input" placeholder="Search games...">
       <a href="https://www.alibaba.com/product-detail/8Bitdo-M30-2-4G-Wireless-Gamepad_1600835594531.html" target="_blank">
-        <img src="https://cdn.sdappnet.cloud/rtx/images/sega_genesis-controller.png" class="icon" alt="Sega Genesis">
+        <img src="https://raw.githubusercontent.com/igiteam/snes-covers/refs/heads/main/snes-controller.png" class="icon" alt="SNES">
       </a>
       <a href="https://cdn.sdappnet.cloud/rtx/sega-genesis_magazine.html" target="_blank">
-        <img src="https://cdn.sdappnet.cloud/rtx/images/sega_genesis-magazine.png" class="icon" alt="Sega Genesis Magazine">
+        <img src="https://raw.githubusercontent.com/igiteam/snes-covers/refs/heads/main/snes-magazine.png" class="icon" alt="SNES Magazine">
       </a>
     </div>
     <div id="saved-results-count"></div>
@@ -317,7 +317,7 @@ def generate_html(games):
 
         if (url_path) {{
           const link = document.createElement('a');
-          link.href = 'https://meyt.netlify.app/search/' + url_path + ' sega genesis';
+          link.href = 'https://meyt.netlify.app/search/' + url_path + ' SNES';
           link.className = 'title-card-link';
           link.rel = 'noopener noreferrer';
           link.target = '_blank';
@@ -380,7 +380,7 @@ def generate_html(games):
     return html
 
 def main():
-    print("🎮 Sega Genesis Games Grid Generator (Xemu Style)")
+    print("🎮 SNES Games Grid Generator (Xemu Style)")
     print("=" * 50)
     
     games = load_games_data()
