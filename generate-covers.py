@@ -11,7 +11,7 @@ from datetime import datetime
 
 # Configuration
 JSON_FILE = "snes-games.json"
-OUTPUT_HTML = "index"
+OUTPUT_HTML = "index.html"
 PLACEHOLDER_IMAGE = "https://raw.githubusercontent.com/igiteam/snes-covers/refs/heads/master/snes-cover-default.png"
 RAW_BASE_URL = "https://raw.githubusercontent.com/igiteam/snes-covers/tree/master/covers"
 
