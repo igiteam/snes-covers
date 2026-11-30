@@ -241,7 +241,7 @@ def generate_html(games):
       <a href="https://www.alibaba.com/product-detail/8Bitdo-M30-2-4G-Wireless-Gamepad_1600835594531.html" target="_blank">
         <img src="https://raw.githubusercontent.com/igiteam/snes-covers/refs/heads/main/snes-controller.png" class="icon" alt="SNES">
       </a>
-      <a href="https://github.io/igiteam/snesmagazines" target="_blank">
+      <a href="https://igiteam.github.io/snesmagazines" target="_blank">
         <img src="https://raw.githubusercontent.com/igiteam/snes-covers/refs/heads/main/snes-magazine.png" class="icon" alt="SNES Magazine">
       </a>
     </div>
