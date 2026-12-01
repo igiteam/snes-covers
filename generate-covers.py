@@ -225,7 +225,7 @@ def generate_html(games):
       top: 0;
       z-index: 1000;
       background-color: #1a1a1a;
-      margin: 0 auto 8px auto;
+      margin: 4px auto 8px auto;
       padding: 0 0 4px 0;
     }}
 
