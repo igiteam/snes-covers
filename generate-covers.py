@@ -80,13 +80,11 @@ def generate_html(games):
 
     *, *::before, *::after {{
       box-sizing: border-box;
-      margin: 0;
-      padding: 0;
     }}
 
     html {{
       scrollbar-width: thin;
-      scrollbar-color: #3a3a3a #141414;
+      scrollbar-color: #1a1a1a #000000;
     }}
 
     html, body {{
@@ -96,7 +94,7 @@ def generate_html(games):
       background-color: #1a1a1a;
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
       margin: 0;
-      padding: 0 0 calc(56px + env(safe-area-inset-bottom, 0px)) 0;
+      padding: 0 14px calc(64px + env(safe-area-inset-bottom, 0px)) 14px;
       overflow-x: hidden;
     }}
 
@@ -106,25 +104,25 @@ def generate_html(games):
     }}
 
     ::-webkit-scrollbar-track {{
-      background: #141414;
+      background: #000000;
     }}
 
     ::-webkit-scrollbar-thumb {{
-      background: #3a3a3a;
+      background: #1a1a1a;
       border-radius: 6px;
-      border: 2px solid #141414;
+      border: 1px solid #000000;
     }}
 
     ::-webkit-scrollbar-thumb:hover {{
-      background: #555555;
+      background: #2b2b2b;
     }}
 
     #results {{
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(calc(220px * var(--zoom)), 1fr));
-      gap: calc(8px * var(--zoom));
-      margin: 0 14px;
-      padding: 0;
+      gap: calc(10px * var(--zoom));
+      max-width: 1400px;
+      margin: 4px auto 0;
       background-color: #1a1a1a;
       position: relative;
       z-index: 1;
@@ -132,13 +130,13 @@ def generate_html(games):
 
     .title-card {{
       background: #2a2a2a;
-      border-radius: 6px;
+      border-radius: 8px;
       overflow: hidden;
       transition: transform 0.2s;
     }}
 
     .title-card:hover {{
-      transform: scale(1.03);
+      transform: scale(1.04);
       z-index: 10;
     }}
 
@@ -181,7 +179,7 @@ def generate_html(games):
       align-items: center;
       justify-content: center;
       text-align: center;
-      padding: 8px;
+      padding: 10px;
       box-sizing: border-box;
       background: linear-gradient(135deg, #2a2a2a 0%, #1a1a1a 100%);
       color: #ddd;
@@ -200,7 +198,7 @@ def generate_html(games):
     .card-body {{
       flex: 1 1 auto;
       min-height: 1px;
-      padding: calc(0.4rem * var(--zoom)) calc(0.5rem * var(--zoom)) !important;
+      padding: calc(0.45rem * var(--zoom)) calc(0.75rem * var(--zoom)) !important;
     }}
 
     .text-center {{
@@ -208,8 +206,8 @@ def generate_html(games):
     }}
 
     .py-1 {{
-      padding-top: 0.2rem !important;
-      padding-bottom: 0.2rem !important;
+      padding-top: 0.25rem !important;
+      padding-bottom: 0.25rem !important;
     }}
 
     .my-0 {{
@@ -221,19 +219,18 @@ def generate_html(games):
       font-size: clamp(10px, calc(12px * var(--zoom)), 15px);
     }}
 
-    /* Search container — flush at top */
+    /* Search container */
     #saved-search-container {{
       position: sticky;
       top: 0;
       z-index: 1000;
       background-color: #1a1a1a;
-      margin: 0;
-      padding: 0 8px 6px 8px;
-      width: 100%;
+      margin: 0 auto 8px auto;
+      padding: 0 0 4px 0;
     }}
 
     #saved-search-input {{
-      padding: 8px 10px;
+      padding: 10px;
       width: 100%;
       min-width: 0;
       border: 1px solid #555;
@@ -247,7 +244,7 @@ def generate_html(games):
     .search-row {{
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 10px;
       min-width: 0;
     }}
 
@@ -265,9 +262,9 @@ def generate_html(games):
 
     #saved-results-count {{
       color: white;
-      font-size: 13px;
+      font-size: 14px;
       text-align: center;
-      margin-top: 4px;
+      margin-top: 5px;
     }}
 
     /* Hide classes */
@@ -284,7 +281,7 @@ def generate_html(games):
       right: 0;
       width: 100%;
       min-height: calc(46px + env(safe-area-inset-bottom, 0px));
-      padding: 6px 10px calc(6px + env(safe-area-inset-bottom, 0px)) 10px;
+      padding: 6px 14px calc(6px + env(safe-area-inset-bottom, 0px)) 14px;
       z-index: 10001;
       background: rgba(20, 20, 20, 0.95);
       backdrop-filter: blur(10px);
@@ -294,7 +291,7 @@ def generate_html(games):
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
+      gap: 12px;
     }}
 
     .bottom-zoom {{
@@ -355,8 +352,8 @@ def generate_html(games):
     }}
 
     @media (max-width: 560px) {{
-      #results {{
-        margin: 0 8px;
+      html, body {{
+        padding: 0 8px calc(62px + env(safe-area-inset-bottom, 0px)) 8px;
       }}
       #zoom-slider {{
         width: 84px;
