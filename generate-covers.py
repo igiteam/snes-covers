@@ -122,9 +122,8 @@ def generate_html(games):
     #results {{
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(calc(220px * var(--zoom)), 1fr));
-      gap: calc(6px * var(--zoom));
-      width: 100%;
-      margin: 0;
+      gap: calc(8px * var(--zoom));
+      margin: 0 14px;
       padding: 0;
       background-color: #1a1a1a;
       position: relative;
@@ -133,7 +132,7 @@ def generate_html(games):
 
     .title-card {{
       background: #2a2a2a;
-      border-radius: 0;
+      border-radius: 6px;
       overflow: hidden;
       transition: transform 0.2s;
     }}
@@ -222,14 +221,14 @@ def generate_html(games):
       font-size: clamp(10px, calc(12px * var(--zoom)), 15px);
     }}
 
-    /* Search container */
+    /* Search container — flush at top */
     #saved-search-container {{
       position: sticky;
       top: 0;
       z-index: 1000;
       background-color: #1a1a1a;
       margin: 0;
-      padding: 6px 8px;
+      padding: 0 8px 6px 8px;
       width: 100%;
     }}
 
@@ -356,6 +355,9 @@ def generate_html(games):
     }}
 
     @media (max-width: 560px) {{
+      #results {{
+        margin: 0 8px;
+      }}
       #zoom-slider {{
         width: 84px;
       }}
